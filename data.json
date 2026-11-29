@@ -1,10 +1,25 @@
 {
-  "last_scraped": "2026-11-28T10:42:49Z",
+  "last_scraped": "2026-11-29T10:47:06Z",
   "sources_scanned": [
     "RBI",
-    "IFSCA"
+    "IFSCA",
+    "SEBI"
   ],
   "updates": [
+    {
+      "id": "ds-_105989.html",
+      "published_date": "2026-11-29",
+      "source": "SEBI",
+      "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+      "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "96FB6913F30.PDF",
       "published_date": "2026-11-28",
