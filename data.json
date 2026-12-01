@@ -1,11 +1,53 @@
 {
-  "last_scraped": "2026-11-30T12:00:24Z",
+  "last_scraped": "2026-12-01T19:41:54Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "iis-_99682.html",
+      "published_date": "2026-12-01",
+      "source": "SEBI",
+      "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "56B8A007A9E.PDF",
+      "published_date": "2026-12-01",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT319FD2C87C4147E488DA7D8B56B8A007A9E.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13772&Mode=0",
+      "published_date": "2026-12-01",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Urban Co-operative Banks \u2013 Licensing, Scheduling and Regulatory Classification) Guidelines, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13772&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "0874E148BB3.PDF",
       "published_date": "2026-11-30",
