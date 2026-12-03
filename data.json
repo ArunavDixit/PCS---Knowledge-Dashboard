@@ -1,11 +1,39 @@
 {
-  "last_scraped": "2026-12-01T19:41:54Z",
+  "last_scraped": "2026-12-03T00:48:54Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "B8F69ECCE51.PDF",
+      "published_date": "2026-12-03",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16291B629430A4EE4ACBBD533B8F69ECCE51.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "aspx?prid=64107",
+      "published_date": "2026-12-03",
+      "source": "RBI",
+      "title": "RBI invites public comments on the Draft \u201cReserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026\u201d",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "iis-_99682.html",
       "published_date": "2026-12-01",
