@@ -1,11 +1,95 @@
 {
-  "last_scraped": "2026-12-03T00:48:54Z",
+  "last_scraped": "2026-12-04T03:25:32Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "vits_84285.html",
+      "published_date": "2026-12-04",
+      "source": "SEBI",
+      "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "its-_84390.html",
+      "published_date": "2026-12-04",
+      "source": "SEBI",
+      "title": "Review of Framework related to exit offer in case of change in sponsor for REITs\u200b",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "DEC4224904D.PDF",
+      "published_date": "2026-12-04",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13774&Mode=0",
+      "published_date": "2026-12-04",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Universal Banks \u2013 Licensing) Amendment Guidelines, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "DEC4224904D.PDF",
+      "published_date": "2026-12-04",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3219F5D939FF39D44DB8D424DEC4224904D.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13774&Mode=0",
+      "published_date": "2026-12-04",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Universal Banks \u2013 Licensing) Amendment Guidelines, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13774&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "B8F69ECCE51.PDF",
       "published_date": "2026-12-03",
