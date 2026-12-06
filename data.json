@@ -1,11 +1,25 @@
 {
-  "last_scraped": "2026-12-05T10:59:45Z",
+  "last_scraped": "2026-12-06T10:40:51Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "Id=13779&Mode=0",
+      "published_date": "2026-12-06",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "9E2891E2ED5.PDF",
       "published_date": "2026-12-05",
