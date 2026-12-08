@@ -1,11 +1,67 @@
 {
-  "last_scraped": "2026-12-07T11:52:56Z",
+  "last_scraped": "2026-12-08T13:32:01Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "5491E7125C0.PDF",
+      "published_date": "2026-12-08",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1672C7DA824318404FC2AF93D5491E7125C0.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "aspx?prid=64150",
+      "published_date": "2026-12-08",
+      "source": "RBI",
+      "title": "RBI issues Draft Amendment Directions for \u2018Disclosure of Interest Rates on Loans by Regulated Entities\u2019",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "09B497B08CD.PDF",
+      "published_date": "2026-12-08",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA39650812202634A163EDD7A049878618D09B497B08CD.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13780&Mode=0",
+      "published_date": "2026-12-08",
+      "source": "RBI",
+      "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13780&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "Id=13779&Mode=0",
       "published_date": "2026-12-06",
