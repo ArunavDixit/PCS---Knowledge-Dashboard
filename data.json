@@ -1,11 +1,25 @@
 {
-  "last_scraped": "2026-12-08T13:32:01Z",
+  "last_scraped": "2026-12-09T15:13:20Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "ompliance_p.pdf",
+      "published_date": "2026-12-09",
+      "source": "SEBI",
+      "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+      "url": "https://www.sebi.gov.in/sebi_data/commondocs/dec-2026/Extension%20of%20timelines%20for%20compliance_p.pdf",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "5491E7125C0.PDF",
       "published_date": "2026-12-08",
