@@ -1,11 +1,95 @@
 {
-  "last_scraped": "2026-12-09T15:13:20Z",
+  "last_scraped": "2026-12-10T17:05:01Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "F7D0F480731.PDF",
+      "published_date": "2026-12-10",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1693E58AC2B06D5E4CAEB7148F7D0F480731.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "aspx?prid=64171",
+      "published_date": "2026-12-10",
+      "source": "RBI",
+      "title": "Reserve Bank invites public comments on the draft \u201cReserve Bank of India (Non-Banking Financial Companies \u2013 Acquisition of Shareholding or Control) Am...",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "F795F90AFDC.PDF",
+      "published_date": "2026-12-10",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT329E1015F4D342F43D09C7E4F795F90AFDC.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13784&Mode=0",
+      "published_date": "2026-12-10",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Rural Co-operative Banks \u2013 Credit Facilities) \u2013 Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "206650AB4B6.PDF",
+      "published_date": "2026-12-10",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT33054781AB2DA364A8198E16206650AB4B6.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13785&Mode=0",
+      "published_date": "2026-12-10",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Rural Co-operative Banks \u2013 Concentration Risk Management) Repeal Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13785&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "ompliance_p.pdf",
       "published_date": "2026-12-09",
