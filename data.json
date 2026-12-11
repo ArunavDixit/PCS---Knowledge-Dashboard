@@ -1,11 +1,39 @@
 {
-  "last_scraped": "2026-12-10T17:05:01Z",
+  "last_scraped": "2026-12-11T18:29:29Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "2C385B7431D.PDF",
+      "published_date": "2026-12-11",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17098241791DF9394D21920FE2C385B7431D.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "aspx?prid=64187",
+      "published_date": "2026-12-11",
+      "source": "RBI",
+      "title": "RBI issues Draft Amendment Directions on \u2018Internal Grievance Redress Mechanism\u2019",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "F7D0F480731.PDF",
       "published_date": "2026-12-10",
