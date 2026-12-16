@@ -1,11 +1,39 @@
 {
-  "last_scraped": "2026-12-15T21:57:27Z",
+  "last_scraped": "2026-12-16T13:38:55Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "nts_106309.html",
+      "published_date": "2026-12-16",
+      "source": "SEBI",
+      "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13793&Mode=0",
+      "published_date": "2026-12-16",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Rural Co-operative Banks - Branch Authorisation) Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13793&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "mcs_106292.html",
       "published_date": "2026-12-15",
