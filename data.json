@@ -1,11 +1,25 @@
 {
-  "last_scraped": "2026-12-18T08:36:23Z",
+  "last_scraped": "2026-12-19T08:17:10Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "ies_106360.html",
+      "published_date": "2026-12-19",
+      "source": "SEBI",
+      "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "nts_106309.html",
       "published_date": "2026-12-16",
