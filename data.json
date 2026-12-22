@@ -1,11 +1,39 @@
 {
-  "last_scraped": "2026-12-21T09:21:46Z",
+  "last_scraped": "2026-12-22T09:19:31Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "2F5E9D21197.PDF",
+      "published_date": "2026-12-22",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/482MD899818B40F4949EB888F22F5E9D21197.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13794&Mode=0",
+      "published_date": "2026-12-22",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13794&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "ies_106360.html",
       "published_date": "2026-12-19",
