@@ -1,11 +1,66 @@
 {
-  "last_scraped": "2026-12-22T09:19:31Z",
+  "last_scraped": "2026-12-23T08:58:02Z",
   "sources_scanned": [
     "RBI",
-    "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "24571C43696.PDF",
+      "published_date": "2026-12-23",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT349E7A8C99482B84E258D2EE24571C43696.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13805&Mode=0",
+      "published_date": "2026-12-23",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "24571C43696.PDF",
+      "published_date": "2026-12-23",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT349E7A8C99482B84E258D2EE24571C43696.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13805&Mode=0",
+      "published_date": "2026-12-23",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13805&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "2F5E9D21197.PDF",
       "published_date": "2026-12-22",
