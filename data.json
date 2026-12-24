@@ -1,7 +1,8 @@
 {
-  "last_scraped": "2026-12-23T08:58:02Z",
+  "last_scraped": "2026-12-24T09:07:02Z",
   "sources_scanned": [
     "RBI",
+    "IFSCA",
     "SEBI"
   ],
   "updates": [
