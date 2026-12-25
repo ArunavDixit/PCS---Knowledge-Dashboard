@@ -1,11 +1,53 @@
 {
-  "last_scraped": "2026-12-24T09:07:02Z",
+  "last_scraped": "2026-12-25T09:18:23Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "ons_106454.html",
+      "published_date": "2026-12-25",
+      "source": "SEBI",
+      "title": "Framework for deployment of funds by Clearing Corporations",
+      "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "7A64AF8AD38.PDF",
+      "published_date": "2026-12-25",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13808&Mode=0",
+      "published_date": "2026-12-25",
+      "source": "RBI",
+      "title": "Reserve Bank of India (Payment Systems \u2013 Miscellaneous) Directions, 2026",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "24571C43696.PDF",
       "published_date": "2026-12-23",
