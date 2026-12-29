@@ -1,11 +1,39 @@
 {
-  "last_scraped": "2026-12-28T10:05:19Z",
+  "last_scraped": "2026-12-29T09:50:10Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "4542EBB00FB.PDF",
+      "published_date": "2026-12-29",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3503EA23F08B6BC429FB31034542EBB00FB.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13809&Mode=0",
+      "published_date": "2026-12-29",
+      "source": "RBI",
+      "title": "Customer Service by Authorised Persons \u2013 Cross-border Transactions",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13809&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "ons_106454.html",
       "published_date": "2026-12-25",
