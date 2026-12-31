@@ -1,11 +1,39 @@
 {
-  "last_scraped": "2026-12-30T09:41:15Z",
+  "last_scraped": "2026-12-31T09:42:42Z",
   "sources_scanned": [
     "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "4433BD0578A.PDF",
+      "published_date": "2026-12-31",
+      "source": "RBI",
+      "title": "",
+      "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT360B25255E717D74ACE83E554433BD0578A.PDF",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
+    {
+      "id": "Id=13819&Mode=0",
+      "published_date": "2026-12-31",
+      "source": "RBI",
+      "title": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal",
+      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13819&Mode=0",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "ps-_106527.html",
       "published_date": "2026-12-30",
