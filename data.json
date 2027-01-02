@@ -1,11 +1,24 @@
 {
-  "last_scraped": "2027-01-01T09:59:45Z",
+  "last_scraped": "2027-01-02T09:28:15Z",
   "sources_scanned": [
-    "RBI",
     "IFSCA",
     "SEBI"
   ],
   "updates": [
+    {
+      "id": "ork_106609.html",
+      "published_date": "2027-01-02",
+      "source": "SEBI",
+      "title": "Removal of Additional Disclosure Framework",
+      "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+      "classification": {
+        "category": "General Housekeeping",
+        "impact_level": "Low",
+        "summary": "Automated summary failed.",
+        "why_it_matters": "Requires manual review.",
+        "affected_entities": []
+      }
+    },
     {
       "id": "4433BD0578A.PDF",
       "published_date": "2026-12-31",
